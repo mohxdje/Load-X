@@ -23,7 +23,7 @@ jobs:
 
       - name: Extract LOADX project
         run: |
-          unzip -o loadx.zip -d extracted
+          unzip -o "Loadx (3).zip" -d extracted
           find extracted -name settings.gradle.kts -print
 
       - name: Locate project
