@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "430152716743",
+    "project_id": "loadx-d522b",
+    "storage_bucket": "loadx-d522b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430152716743:android:b61e84e05962671ff289e2",
+        "android_client_info": {
+          "package_name": "com.aistudio.loadx.kzrmqt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALFlK5tie2cUx4O_L9Y1xezc4NdrJ0X2s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
