@@ -32,6 +32,9 @@ jobs:
           PROJECT_DIR=$(dirname "$(find extracted -name settings.gradle.kts -print -quit)")
           echo "PROJECT_DIR=$PROJECT_DIR" >> $GITHUB_ENV
           echo "Project found at: $PROJECT_DIR"
+            - name: Add Firebase config
+        run: |
+          cp google-services.json "$PROJECT_DIR/app/google-services.json"
       - name: Generate Debug Keystore
         run: |
           keytool -genkeypair -v \
